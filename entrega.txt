@@ -1,0 +1,17 @@
+INTEGRANTES:
+
+Nicolas Alvares - RM 557271
+Gabriel Yeshua Pasquali - RM 8273
+Millena Queiroz - RM 558825
+
+DISCIPLINA:
+Advanced Programming And Mobile Dev
+
+PROJETO:
+Controle de Missão Espacial - Solução Integrada Backend + Mobile
+
+DESCRIÇÃO:
+Projeto desenvolvido com backend em Java Spring Boot e aplicativo mobile em React Native com TypeScript. A solução permite cadastrar e consultar sensores, módulos computacionais e alertas críticos de uma missão espacial. O aplicativo mobile consome a API utilizando requisições GET e POST. Os dados são persistidos em banco de dados H2 em modo file.
+
+LINK DO GITHUB:
+https://github.com/seu-usuario/Global_solution_missao_espacial
